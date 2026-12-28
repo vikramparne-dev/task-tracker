@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Task Tracker custom ignore rules
+.env
+__pycache__/
+node_modules/
+dist/
+*~
+/First-pjt/
